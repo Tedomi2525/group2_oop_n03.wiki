@@ -3,11 +3,12 @@ Welcome to the group2_oop_n03 wiki!
 ## Thành viên:
 ### Hoàng Minh Quân
 ### Phạm Hồng Đức
-
-- Giao diện cửa sổ JSP.- Có chức năng quản lý sách, tài liệu.
- + Thêm, sửa, xóa sách, tài liệu và số lượng.
- + Liệt kê thông sách, tài liệu; Số lượng tồn; Người đang mượn, ….- Có chức năng mượn sách, trả sách.
- + Khi xử lý chức năng này cần có thêm thông tin sinh viên mượn.
+## Chức năng
+- Giao diện cửa sổ JSP.-
++ Có chức năng quản lý sách, tài liệu.
++ Thêm, sửa, xóa sách, tài liệu và số lượng.
++ Liệt kê thông sách, tài liệu; Số lượng tồn; Người đang mượn, ….- Có chức năng mượn sách, trả sách.
++ Khi xử lý chức năng này cần có thêm thông tin sinh viên mượn.
 ## UML 
 ![Class diagram](https://github.com/user-attachments/assets/9bcaa996-1d4d-416c-a1ec-1f3307bc27de)
 ![Sequense 1](https://github.com/user-attachments/assets/12decf11-9a07-455c-ab68-12c7194769bc)
