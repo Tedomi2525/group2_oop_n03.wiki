@@ -4,7 +4,7 @@ Welcome to the group2_oop_n03 wiki!
 ### Hoàng Minh Quân
 ### Phạm Hồng Đức
 ## Chức năng
-- Giao diện cửa sổ JSP.-
+- Giao diện cửa sổ JSP.
 + Có chức năng quản lý sách, tài liệu.
 + Thêm, sửa, xóa sách, tài liệu và số lượng.
 + Liệt kê thông sách, tài liệu; Số lượng tồn; Người đang mượn, ….- Có chức năng mượn sách, trả sách.
