@@ -5,10 +5,12 @@ Welcome to the group2_oop_n03 wiki!
 ### Phạm Hồng Đức
 ## Chức năng
 - Giao diện cửa sổ JSP kết hợp Java Servlet.
++ Chức năng Sign up, Log in cho quản lý.
 + Có chức năng quản lý sách, tài liệu.
 + Thêm, sửa, xóa sách, tài liệu và số lượng.
-+ Liệt kê thông sách, tài liệu; Số lượng tồn; Người đang mượn, ….- Có chức năng mượn sách, trả sách.
-+ Khi xử lý chức năng này cần có thêm thông tin sinh viên mượn.
++ Liệt kê thông tin sách, tài liệu.
++ Có chức năng mượn sách, trả sách.
++ Danh sách thông tin người mượn.
 ## UML 
 ![Class diagram](https://github.com/user-attachments/assets/0982b2f2-4551-4c83-830e-2b3fb044a8b9)
 ![Sequense 1](https://github.com/user-attachments/assets/12decf11-9a07-455c-ab68-12c7194769bc)
