@@ -22,6 +22,10 @@ Welcome to the group2_oop_n03 wiki!
 ## Khi đăng nhập thì lưu vào txt:
 ![Screenshot_878](https://github.com/user-attachments/assets/ca19631b-4676-48b2-ab52-8ce27e2e0fcc)
 ![Screenshot_879](https://github.com/user-attachments/assets/1c98c126-31a4-44a7-87da-b9b9961aaeeb)
-![Screenshot_880](https://github.com/user-attachments/assets/3c538e1b-dce1-4a3d-9e1a-7fd3decf8373)
+![Screenshot_880](https://github.com/user-attachment
 
+
+## Kết nối đến cơ sở dữ liệu
+
+![btvn](https://github.com/user-attachments/assets/618ae0c0-74b4-4683-9903-ae379a91b1af)
 
