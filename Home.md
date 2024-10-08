@@ -4,7 +4,7 @@ Welcome to the group2_oop_n03 wiki!
 ### Hoàng Minh Quân
 ### Phạm Hồng Đức
 ## Chức năng
-###Giao diện cửa sổ JSP kết hợp Java Servlet.
+### Giao diện cửa sổ JSP kết hợp Java Servlet.
 + Chức năng Sign up, Log in cho quản lý.
 + Có chức năng quản lý sách, tài liệu.
 + Thêm, sửa, xóa sách, tài liệu và số lượng.
