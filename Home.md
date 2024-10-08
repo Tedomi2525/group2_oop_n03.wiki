@@ -13,10 +13,11 @@ Welcome to the group2_oop_n03 wiki!
 + Danh sách thông tin người mượn.
 
 ## UML 
-![Class diagram](https://github.com/user-attachments/assets/0982b2f2-4551-4c83-830e-2b3fb044a8b9)
-![Sequense 1](https://github.com/user-attachments/assets/12decf11-9a07-455c-ab68-12c7194769bc)
-![Sequense 2](https://github.com/user-attachments/assets/63672149-324c-40dc-8e68-dcc3caf560c0)
-![Sequense 3](https://github.com/user-attachments/assets/d5c48341-4a3b-477b-9245-c973f2952dcd)
+Structural![Class diagram](https://github.com/user-attachments/assets/0982b2f2-4551-4c83-830e-2b3fb044a8b9)
+Sequense 1 (Sign up/Log in)![Sequense 1](https://github.com/user-attachments/assets/12decf11-9a07-455c-ab68-12c7194769bc)
+Sequense 2 (Book management)![Sequense 2](https://github.com/user-attachments/assets/63672149-324c-40dc-8e68-dcc3caf560c0)
+Sequense 3 (Check out/Drop off)![Sequense 3](https://github.com/user-attachments/assets/d5c48341-4a3b-477b-9245-c973f2952dcd)
+
 ## Giao diện đầu tiên của dự án
 ![1](https://github.com/user-attachments/assets/ffdac91f-daaa-4fd4-9985-c78ee735db37)
 
