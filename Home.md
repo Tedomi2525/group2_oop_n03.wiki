@@ -5,7 +5,7 @@ Welcome to the group2_oop_n03 wiki!
 ### Phạm Hồng Đức
 ## Chức năng
 ### Giao diện cửa sổ JSP kết hợp Java Servlet.
-+ Chức năng Sign up, Log in cho quản lý.
++ Chức năng Đăng kí, Đăng nhập cho quản lý.
 + Thêm, sửa, xóa sách, tài liệu và số lượng.
 + Liệt kê thông tin sách, tài liệu.
 + Tìm kiếm sách theo tên sách
