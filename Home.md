@@ -24,8 +24,7 @@ Sequense 3 (Check out/Drop off)![Sequense 3](https://github.com/user-attachments
 ## Khi đăng nhập thì lưu vào txt:
 ![Screenshot_878](https://github.com/user-attachments/assets/ca19631b-4676-48b2-ab52-8ce27e2e0fcc)
 ![Screenshot_879](https://github.com/user-attachments/assets/1c98c126-31a4-44a7-87da-b9b9961aaeeb)
-![Screenshot_880](https://github.com/user-attachment
-
+![Screenshot_880](https://github.com/user-attachments/assets/9d5ccafa-6ff8-46ca-be5c-dff6c1bf15e9)
 
 ## Kết nối đến cơ sở dữ liệu
 
