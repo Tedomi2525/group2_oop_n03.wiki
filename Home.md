@@ -8,6 +8,7 @@ Welcome to the group2_oop_n03 wiki!
 + Chức năng Sign up, Log in cho quản lý.
 + Thêm, sửa, xóa sách, tài liệu và số lượng.
 + Liệt kê thông tin sách, tài liệu.
++ Tìm kiếm sách theo tên sách
 + Có chức năng mượn sách, trả sách.
 + Danh sách thông tin người mượn.
 
