@@ -19,7 +19,9 @@ Sequense 2 (Book management)![Sequense 2](https://github.com/user-attachments/as
 Sequense 3 (Check out/Drop off)![Sequense 3](https://github.com/user-attachments/assets/d5c48341-4a3b-477b-9245-c973f2952dcd)
 
 ## Giao diện đầu tiên của dự án
-![1](https://github.com/user-attachments/assets/ffdac91f-daaa-4fd4-9985-c78ee735db37)
+![378e7ee2-3589-4981-a21f-c68e378a8db2](https://github.com/user-attachments/assets/7b53fd0d-807a-4e21-a47f-ac086eb05a34)
+![image](https://github.com/user-attachments/assets/f9aa1a2c-f89e-4311-8793-50de2dbabd3f)
+
 
 ## Khi đăng nhập thì lưu vào txt:
 ![Screenshot_878](https://github.com/user-attachments/assets/ca19631b-4676-48b2-ab52-8ce27e2e0fcc)
