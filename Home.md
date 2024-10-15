@@ -29,6 +29,6 @@ Sequense 3 (Check out/Drop off)![Sequense 3](https://github.com/user-attachments
 ![Screenshot_880](https://github.com/user-attachments/assets/9d5ccafa-6ff8-46ca-be5c-dff6c1bf15e9)
 
 ## Kết nối đến cơ sở dữ liệu
+![btvn](https://github.com/user-attachments/assets/3cd321ad-a54b-41c3-99d6-670eb5a0ecd5)
 
-![btvn](https://github.com/user-attachments/assets/618ae0c0-74b4-4683-9903-ae379a91b1af)
 
