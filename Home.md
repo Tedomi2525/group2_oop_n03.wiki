@@ -1,8 +1,8 @@
 Welcome to the group2_oop_n03 wiki!
 # Xây dựng ứng dụng quản lý thư viện.
 ## Thành viên:
-### Hoàng Minh Quân
-### Phạm Hồng Đức
+### Hoàng Minh Quân - thực hiện 50%
+### Phạm Hồng Đức - thực hiện 50%
 ## Chức năng
 ### Giao diện cửa sổ JSP kết hợp Java Servlet.
 + Chức năng Đăng kí, Đăng nhập cho quản lý.
